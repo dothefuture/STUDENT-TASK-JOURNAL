@@ -15,3 +15,6 @@
 ## Что получилось
 
 Создан проект Student Task Journal.
+
+## Ссылка на репозиторий 
+[https://github.com/dothefuture/STUDENT-TASK-JOURNAL]
